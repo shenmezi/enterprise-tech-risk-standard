@@ -12,6 +12,17 @@
 
 - [企业级软件系统技术风险防控规范 V1.1（中文）](docs/企业级软件系统技术风险防控规范.md)
 
+
+## 项目维护与参与
+
+- [贡献指南](CONTRIBUTING.md)
+- [V1.2 项目路线图](ROADMAP.md)
+- [第一篇技术文章：为什么整理这份规范？](articles/为什么整理企业级软件系统技术风险防控规范.md)
+- [提交技术勘误](https://github.com/shenmezi/enterprise-tech-risk-standard/issues/new?template=01-technical-correction.md)
+- [提出风险控制建议](https://github.com/shenmezi/enterprise-tech-risk-standard/issues/new?template=02-risk-proposal.md)
+- [分享工程风险案例](https://github.com/shenmezi/enterprise-tech-risk-standard/issues/new?template=03-engineering-case.md)
+
+
 ## 主要内容
 
 1. 总则：风险等级、规范强度、适用范围与例外管理
