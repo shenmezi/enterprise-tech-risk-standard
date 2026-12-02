@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读项目规范
+    url: https://github.com/shenmezi/enterprise-tech-risk-standard
+    about: 提交问题前，请先查看当前版本和贡献指南。
